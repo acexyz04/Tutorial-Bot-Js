@@ -17,5 +17,5 @@ Ein schlanker Discord Bot auf Basis von **Node.js + discord.js v14**, gebaut fü
 ### Repository klonen
 
 ```bash
-git clone https://github.com/DEINNAME/Tutorial-Bot-Js.git
+git clone https://github.com/acexyz04/Tutorial-Bot-Js.git
 cd Tutorial-Bot-Js
